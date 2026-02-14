@@ -1,0 +1,72 @@
+{
+  "header": {
+    "owner": "Ramesh Babu",
+    "month": "Febrauary",
+    "updatedOn": "2026-02-14"
+  },
+  "dailyActivities": {
+    "daily-1": false,
+    "daily-2": false,
+    "daily-3": false,
+    "daily-4": false,
+    "daily-5": false
+  },
+  "weeklyActivities": {
+    "weekly-1-1": false,
+    "weekly-1-2": false,
+    "weekly-1-3": false,
+    "weekly-1-4": false,
+    "weekly-2-1": false,
+    "weekly-2-2": false,
+    "weekly-2-3": false,
+    "weekly-2-4": false,
+    "weekly-3-1": false,
+    "weekly-3-2": false,
+    "weekly-3-3": false,
+    "weekly-3-4": false,
+    "weekly-4-1": false,
+    "weekly-4-2": false,
+    "weekly-4-3": false,
+    "weekly-4-4": false,
+    "weekly-5-1": false,
+    "weekly-5-2": false,
+    "weekly-5-3": false,
+    "weekly-5-4": false
+  },
+  "monthlyActivities": {
+    "monthly-1-1": false,
+    "monthly-1-2": false,
+    "monthly-1-3": false,
+    "monthly-1-4": false,
+    "monthly-2-1": false,
+    "monthly-2-2": false,
+    "monthly-2-3": false,
+    "monthly-2-4": false,
+    "monthly-3-1": false,
+    "monthly-3-2": false,
+    "monthly-3-3": false,
+    "monthly-3-4": false,
+    "monthly-4-1": false,
+    "monthly-4-2": false,
+    "monthly-4-3": false,
+    "monthly-4-4": false,
+    "monthly-5-1": false,
+    "monthly-5-2": false,
+    "monthly-5-3": false,
+    "monthly-5-4": false,
+    "monthly-6-1": false,
+    "monthly-6-2": false,
+    "monthly-6-3": false,
+    "monthly-6-4": false
+  },
+  "dailyList": {
+    "monday": "Surface Hinge Safety Checklist Preparation\nSTO Wiring Check\nIHTM Alternate Resource Assignment\nD8 Status\nTTIN Engineer Visit Check",
+    "tuesday": "Check LOTO Training Engineers Availability\nODU Engineer Assignment\nHinge Assembly Meeting\nSangwoo Engineer Visit Check",
+    "wednesday": "Review with Engineers\n27 MC Resource tracking\nIHTM Status updation\nSangwoo Project Status \nTTIN Installation Status\n\n",
+    "thursday": "Ensure LOTO Training attended\nGet Roofcell Program Plan\nIHTM work status updation",
+    "friday": "",
+    "saturday": ""
+  },
+  "timestamp": "2026-02-14T17:33:15.587Z",
+  "savedDate": "2026-02-14"
+}
